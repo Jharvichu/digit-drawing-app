@@ -1,0 +1,6 @@
+# Entornos
+venv/
+
+# Dataset
+X.npy
+y.npy
