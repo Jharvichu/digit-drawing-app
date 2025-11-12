@@ -35,7 +35,7 @@ def upload():
 def prepare_dataset():
     images = []
     labels = []
-    digits = [str(i) for i in range(10)]
+    d = [str(i) for i in range(10)]
     for digit in d:
         folder_path = os.path.join('digits', digit)
         filelist = glob.glob(f'{folder_path}/*.png')
